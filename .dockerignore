@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+chroma_db/
+data/uploads/
+.flashrank_cache/
+test_regintel.db
+*.db
+.git/
+.pytest_cache/
+terminals/

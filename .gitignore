@@ -1,0 +1,51 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and vector stores
+*.db
+*.sqlite3
+chroma_db/
+.flashrank_cache/
+
+# Uploads and runtime data
+data/uploads/*
+!data/uploads/.gitkeep
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.cache/
+huggingface/
+
+# Terraform state (may contain secrets)
+deploy/aws/terraform/.terraform/
+deploy/aws/terraform/*.tfstate
+deploy/aws/terraform/*.tfstate.*
+deploy/aws/terraform/backend.hcl
+deploy/aws/terraform/terraform.tfvars
+
+# Docker volumes
+redis_data/

@@ -1,0 +1,13 @@
+project_name = "regintel-rag"
+environment  = "production"
+aws_region   = "us-east-1"
+
+# Set after first CI build or manually tag an image
+# container_image = "123456789012.dkr.ecr.us-east-1.amazonaws.com/regintel-rag:main"
+
+# GitHub repo for OIDC deploy role (org/repo)
+github_oidc_repo = "your-org/regintel-rag"
+
+api_desired_count      = 2
+worker_desired_count   = 1
+frontend_desired_count = 1
